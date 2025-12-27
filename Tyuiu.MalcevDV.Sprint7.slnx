@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Task/">
+    <Project Path="Tyuiu.MalcevDV.Sprint7.V9.Lib/Tyuiu.MalcevDV.Sprint7.V9.Lib.csproj" />
+    <Project Path="Tyuiu.MalcevDV.Sprint7.V9.Test/Tyuiu.MalcevDV.Sprint7.V9.Test.csproj" />
+    <Project Path="Tyuiu.MalcevDV.Sprint7.V9/Tyuiu.MalcevDV.Sprint7.V9.csproj" />
+  </Folder>
+</Solution>
